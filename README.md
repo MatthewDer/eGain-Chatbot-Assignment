@@ -21,3 +21,14 @@ The main states are: intent (track/agent), asking for tracking ID, package looku
 | `123` | Invalid format | Validation error |
 | `abc` | Invalid format | Validation error |
 | `999999` | Valid format | Order not found |
+
+## 🖼️ Screenshots / Examples
+
+### Initial Greeting
+![Initial greeting](screenshots/chatbot-greeting.png)
+
+### Invalid Input Handling
+![Invalid input handling](screenshots/chatbot-invalid-id.png)
+
+### Delayed Order Resolution
+![Delayed order resolution](screenshots/chatbot-delayed.png)
