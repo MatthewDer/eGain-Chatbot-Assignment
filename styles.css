@@ -1,0 +1,27 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, Arial, sans-serif; margin: 0; background: #f6f7fb; }
+
+.app { max-width: 720px; margin: 24px auto; padding: 12px; }
+
+.chat {
+  height: 420px;
+  overflow-y: auto;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 10px;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.msg { padding: 10px 12px; border-radius: 12px; max-width: 75%; white-space: pre-wrap; }
+.msg.bot { background: #eef2ff; align-self: flex-start; }
+.msg.user { background: #dbeafe; align-self: flex-end; }
+
+.quick-replies { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.chip { padding: 8px 10px; border-radius: 999px; border: 1px solid #ddd; background: #fff; cursor: pointer; }
+
+.input-bar { display: grid; grid-template-columns: 1fr auto; gap: 8px; }
+.input { padding: 10px; border-radius: 10px; border: 1px solid #ddd; }
+.send { padding: 10px 14px; border-radius: 10px; border: 1px solid #ddd; background: #fff; cursor: pointer; }
